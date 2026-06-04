@@ -39,7 +39,7 @@ with mlflow.start_run():
     mlflow.log_metric("accuracy", accuracy)
 
     # Log model artifact
-    mlflow.sklearn.log_model(model, "model")
+    # mlflow.sklearn.log_model(model, "model")
 
     print("Training completed")
     print("Accuracy:", accuracy)
