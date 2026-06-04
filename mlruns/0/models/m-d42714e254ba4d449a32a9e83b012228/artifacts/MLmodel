@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Users/hp/Desktop/dey2ml/mlruns/0/models/m-d42714e254ba4d449a32a9e83b012228/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.11
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+    skops_trusted_types: null
+mlflow_version: 3.13.0
+model_id: m-d42714e254ba4d449a32a9e83b012228
+model_size_bytes: 57156
+model_uuid: m-d42714e254ba4d449a32a9e83b012228
+prompts: null
+run_id: f1c0b6b8b4a9403182231f4dc49e1648
+utc_time_created: '2026-06-04 06:17:38.369219'
